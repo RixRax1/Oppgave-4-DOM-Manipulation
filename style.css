@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  background-color: aliceblue;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 32px;
+  color: #b24f4f;
+}
+
+/* Container for the cards */
+#card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+/* Individual card styling */
+.pokemon-card {
+  border: 10px solid #f5f5f5;
+  padding: 15px;
+  width: 200px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.pokemon-card.water {
+  background-color: #87d3f8;
+}
+
+.pokemon-card.fire {
+  background-color: #ff7538;
+}
+
+.pokemon-card.grass {
+  background-color: #50c878;
+}
+
+.pokemon-card.electric {
+  background-color: #fdee00;
+}
+
+.pokemon-card.shiny {
+  border: 3px solid goldenrod;
+  box-shadow: 0 0 15px gold;
+  background-color: gold;
+}
+
+.pokemon-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Pokemon image style */
+.pokemon-image {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.pokemon-name {
+  margin: 0;
+  font-size: 20px;
+  color: #222;
+}
+
+.pokemon-type,
+.pokemon-ability,
+.pokemon-hp,
+.pokemon-weakness {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #000000;
+}
