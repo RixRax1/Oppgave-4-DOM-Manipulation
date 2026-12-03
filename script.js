@@ -79,7 +79,7 @@ const pokemons = [
   {
     name: "Mr. Mime",
     type: "Psychic",
-    hp: 50,
+    hp: 40,
     weakness: ["Posion", "Ghost", "Steel"],
     abilities: ["Soundproof", "Filter"],
   },
@@ -89,7 +89,7 @@ const pokemons = [
 const container = document.querySelector("#card-container");
 
 // Loop through the pokemons array
-for (let pokemon of pokemons) {
+function createPokemonCard(pokemon) {
   // Create a card (article)
   const card = document.createElement("article");
 
@@ -148,3 +148,31 @@ for (let pokemon of pokemons) {
   // append the article to the container
   container.append(card);
 }
+
+// Draw and display up to 10 different Pokemons.
+function showAllPokemons() {
+  // Remove cards from the previous draw.
+  container.replaceChildren();
+
+  // Copy the array so the original stays unchanged
+  const availablePokemons = [...pokemons];
+  const numberOfCards = Math.min(12, availablePokemons.length);
+
+  for (let i = 0; i < numberOfCards; i++) {
+    // Pick random indedx from the remaining Pokemon.
+    const randomIndex = Math.floor(Math.random() * availablePokemons.length);
+
+    const pokemon = availablePokemons[randomIndex];
+    createPokemonCard(pokemon);
+
+    // Remove the selected Pokémon to prevent duplicates in this draw.
+    availablePokemons.splice(randomIndex, 1);
+  }
+}
+
+// Display cards when the page loads.
+showAllPokemons();
+
+// Draw new cards when the button is clicked.
+const newCardsButton = document.querySelector("#new-cards-button");
+newCardsButton.addEventListener("click", showAllPokemons);
