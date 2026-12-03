@@ -76,6 +76,13 @@ const pokemons = [
     weakness: ["Water", "Rock"],
     abilities: ["Whip", "Blaze"],
   },
+  {
+    name: "Mr. Mime",
+    type: "Psychic",
+    hp: 50,
+    weakness: ["Posion", "Ghost", "Steel"],
+    abilities: ["Soundproof", "Filter"],
+  },
 ];
 
 // Target card-container
