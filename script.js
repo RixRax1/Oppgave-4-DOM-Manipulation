@@ -27,6 +27,55 @@ const pokemons = [
     weakness: ["Ground", "Water"],
     abilities: ["Thunderbolt", "Volt Tackle"],
   },
+  {
+    name: "Quaxly",
+    type: "Water",
+    hp: 70,
+    weakness: ["Grass", "Electric"],
+    abilities: ["Reckless Charge", "Water Splash"],
+  },
+  {
+    name: "Eevee",
+    type: "Normal",
+    hp: 190,
+    weakness: ["Ice", "Rock"],
+    abilities: ["Run away", "Tail whip"],
+  },
+  {
+    name: "Sylveon",
+    type: "Fairy",
+    hp: 110,
+    weakness: ["Normal", "Psychic"],
+    abilities: ["Dazzling gleam", "Moonblast"],
+  },
+  {
+    name: "Haunter",
+    type: "Ghost",
+    hp: 80,
+    weakness: ["Ghost", "Psychic"],
+    abilities: ["Levitate", "Bite"],
+  },
+  {
+    name: "Swablu",
+    type: "Flying",
+    hp: 50,
+    weakness: ["Electric", "Rock", "Ice"],
+    abilities: ["Peck", "Natural cure"],
+  },
+  {
+    name: "Clefairy",
+    type: "Fairy",
+    hp: 150,
+    weakness: ["Poison", "Steel"],
+    abilities: ["Cute charm", "Magic guard"],
+  },
+  {
+    name: "Charmeleon",
+    type: "Fire",
+    hp: 90,
+    weakness: ["Water", "Rock"],
+    abilities: ["Whip", "Blaze"],
+  },
 ];
 
 // Target card-container
