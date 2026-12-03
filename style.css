@@ -46,7 +46,7 @@ h1 {
 
 /* Individual card styling */
 .pokemon-card {
-  border: 10px solid #f5f5f5;
+  border: 10px solid #cdcdcd;
   padding: 15px;
   width: 260px;
   max-width: 100%;
@@ -70,6 +70,10 @@ h1 {
   background-color: #50c878;
 }
 
+.pokemon-card.bug {
+  background-color: #568203;
+}
+
 .pokemon-card.electric {
   background-color: #fdee00;
 }
@@ -82,11 +86,16 @@ h1 {
   background-color: #ff91af;
 }
 
-.pokemon-card.ghost {
+.pokemon-card.ghost,
+.pokemon-card.poison {
   background-color: #7851a9;
 }
 
 .pokemon-card.flying {
+  background-color: #cbeaff;
+}
+
+.pokemon-card.steel {
   background-color: #c0c0c0;
 }
 
@@ -94,7 +103,7 @@ h1 {
   background-color: #f64a8a;
 }
 
-.pokemon-card.shiny {
+.pokemon-card.gold {
   border: 10px solid goldenrod;
   box-shadow: 0 0 15px gold;
   background-color: gold;

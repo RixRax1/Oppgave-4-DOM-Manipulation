@@ -83,6 +83,41 @@ const pokemons = [
     weakness: ["Posion", "Ghost", "Steel"],
     abilities: ["Soundproof", "Filter"],
   },
+  {
+    name: "Weedle",
+    type: "Bug",
+    hp: 50,
+    weakness: ["Fire", "Flying"],
+    abilities: ["Ram", "Bug bite"],
+  },
+  {
+    name: "Ekans",
+    type: "Poison",
+    hp: 60,
+    weakness: ["Ground", "Psychic"],
+    abilities: ["Wrap", "Tail smack"],
+  },
+  {
+    name: "Oddish",
+    type: "Grass",
+    hp: 50,
+    weakness: ["Fire", "Ice", "Psychic", "Flying"],
+    abilities: ["Leaf boomerang", "Grass knot"],
+  },
+  {
+    name: "Shinx",
+    type: "Electric",
+    hp: 60,
+    weakness: ["Ground"],
+    abilities: ["Thunder Jolt", "Wild kick"],
+  },
+  {
+    name: "Magnemite",
+    type: "Steel",
+    hp: 60,
+    weakness: ["Fire", "Fighting"],
+    abilities: ["Searching magnet", "Tackle"],
+  },
 ];
 
 // Target card-container
@@ -135,11 +170,12 @@ function createPokemonCard(pokemon) {
   // add a class
   abilities.classList.add("pokemon-abilities");
 
-  // 10% chance of shiney card
-  const isShiny = Math.random() < 0.1;
-  if (isShiny) {
-    card.classList.add("shiny");
-    hp.textContent = `Hp: ${pokemon.hp + 20} (+20 shiny bonus!)`;
+  // 10% chance of gold card
+  const isGold = Math.random() < 0.1;
+
+  if (isGold) {
+    card.classList.add("gold");
+    hp.textContent = `HP: ${pokemon.hp + 20} (+20 gold bonus!)`;
   }
 
   // append h2, img, p, p, p into the card (article)
