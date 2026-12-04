@@ -123,7 +123,6 @@ const pokemons = [
 // Target card-container
 const container = document.querySelector("#card-container");
 
-// Loop through the pokemons array
 function createPokemonCard(pokemon) {
   // Create a card (article)
   const card = document.createElement("article");
